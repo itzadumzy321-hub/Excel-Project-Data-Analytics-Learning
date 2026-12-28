@@ -9,7 +9,7 @@ This data Jobs Salary Dashboard was created for people looking for jobs in the d
 The data is from a course-learned excel project. The data contains information on Job titles, salaries, locations and essential skills that are presented here. I will be taking you through what I learnt using Excel ansd what I accomplished in this project.
 
 ### Dashbaord File
-My final basboard is in [PROJECT DASHBOARD BUILDING LEARNING](PROJECT_DASHBOARD_BUILDING_LEARNING.xlsx) 
+My final basboard is in [PROJECT_1_DASHBOARD](PROJECT_1_DASHBOARD.xlsx) 
 
 ### Excel Skills Used  
 The following Excel Skills were utilized for analysis:
