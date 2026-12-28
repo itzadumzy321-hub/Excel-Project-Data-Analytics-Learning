@@ -1,7 +1,7 @@
 # Project 2 Analysis  
 <img width="1440" height="900" alt="Project done 4" src="https://github.com/user-attachments/assets/5d8a1e08-2ca0-4469-a814-871f64112c07" />  
 
-## Dashboard File  
+## Project File  
 The analysis project is conatained [PROJECT_2_ANALYSIS](PROJECT_2_ANALYSIS.xlsx)  
 
 
